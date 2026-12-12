@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>digidog</title>
+</head>
+<body>
+
+  <center>
+    <!-- main title -->
+    <h1>digidog</h1>
+  </center>
+  <hr>
+
+  <br>
+
+  <center>
+    <!-- allow user to type custom dog name-->
+    <label for="dog-name">Name: </label>
+    <input type="text" id="dog-name" placeholder="Type dog's name..." maxlength="12">
+    <br><br>
+
+    <marquee id="name-banner" width="240">Unnamed Dog</marquee>
+    <br>
+
+    <!-- dog box -->
+    <table border="3" width="240" height="140" cellpadding="15">
+      <tr>
+        <td align="center" valign="middle">
+          <pre id="pet-screen"></pre>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+  <!-- poop timer box -->
+    <table border="3" width="300" height="50" cellpadding="15">
+      <tr>
+        <td align="center" valign="middle">
+            next poop in: <span id="poop-timer">2:00</span>
+            <br>
+            ˗ˋˏ💩ˎˊ˗: shower to clean the poop
+        </td>
+      </tr>
+    </table>
+    <br>
+  </center>
+
+  <center>
+    <table cellpadding="10">
+      <tr>
+        <!-- stats box -->
+        <td valign="top">
+          <table border="3" width="240" height="140" cellpadding="10">
+            <tr>
+              <td>
+                happiness:<br>
+                <progress id="happiness-bar" value="100" max="100"></progress>
+                <br>
+
+                hunger:<br>
+                <progress id="hunger-bar" value="100" max="100"></progress>
+                <br>
+
+                energy:<br>
+                <progress id="energy-bar" value="100" max="100"></progress>
+                <br>
+
+                hygiene:<br>
+                <progress id="hygiene-bar" value="100" max="100"></progress>
+                <br>
+              </td>
+            </tr>
+          </table>
+        </td>
+
+        <!-- control box -->
+        <td valign="top">
+          <table border="3" width="240" height="140" cellpadding="10">
+            <tr>
+              <td align="center" valign="middle">
+                <button id="play-btn">play ᳂</button>
+                <button id="feed-btn">feed 𓌉◯𓇋</button>
+                <button id="sleep-btn">sleep ᶻ 𝗓 𐰁</button>
+                <button id="shower-btn">shower .˚○ • ° </button>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
+
+  <script src="pet.js"></script>
+</body>
+</html>
